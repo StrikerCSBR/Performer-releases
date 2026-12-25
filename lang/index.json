@@ -1,0 +1,50 @@
+{
+ "ar": {
+  "sha256": "ecf83706f084e6f341a18ab5f3132af29969a66448a4335aef596f738f66dc4d",
+  "size": 94724
+ },
+ "de": {
+  "sha256": "97dc1279695b41f4cfc927f17a593421279b096487d0b40577b9c978cbf00d35",
+  "size": 74695
+ },
+ "es": {
+  "sha256": "d910f2954afadebba9c47707cf2ffc9ec4cc0947ae55bc209041a6eacecde625",
+  "size": 75152
+ },
+ "fr": {
+  "sha256": "70ceb5b23af325dc817b5b361ad34372e4409a9ce17aff303841f5f7d700c0f0",
+  "size": 77388
+ },
+ "hi": {
+  "sha256": "949a21707d73ca4b4151945295631e5564b5c327ad1d5c26b7a7237bcaf6c3b4",
+  "size": 134436
+ },
+ "id": {
+  "sha256": "71e242042785fe12ff28070c91b246cb83f85def2d42825d01fbd7559b5247fe",
+  "size": 72180
+ },
+ "it": {
+  "sha256": "d6aacc3cbe05e3c0663763bdaaf4062fbddd6c74d8e72f4e4becd2fd8d1af1a6",
+  "size": 74798
+ },
+ "ja": {
+  "sha256": "e7217e1fee84dcd356492f2c214f6303009364d2f7edaeea126416bfcca72fdb",
+  "size": 91402
+ },
+ "ko": {
+  "sha256": "42414006084b8278e5637954a217166026708baba343aef51abb5a8801c1563c",
+  "size": 80540
+ },
+ "ru": {
+  "sha256": "5e37e96cd53d98edefa03a371908d7139d602ca4e6b5a3459c36b3b493277056",
+  "size": 106792
+ },
+ "tr": {
+  "sha256": "5e2a0f714b04e32e1dde15545e7742199f73c702486d5e1c1ba8095f472089a7",
+  "size": 75256
+ },
+ "zh": {
+  "sha256": "342a78bf54805d400bc4ce7c5d5f5241cb54fd9cda03acb22fb0fc14c631f22c",
+  "size": 68501
+ }
+}
